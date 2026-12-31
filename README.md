@@ -3,7 +3,7 @@
 <h1 align="center">学习倒计时 · StudyCountdown</h1>
 
 <p align="center">一款对 ADHD 和启动困难友好的 macOS 菜单栏倒计时番茄钟。</p>
-<p align="center"><a href="https://github.com/N314NNN/StudyCountdown/releases/download/v1.0.1/StudyCountdown-1.0.1-arm64.dmg"><strong>下载 macOS 版 DMG</strong></a>　·　<a href="https://github.com/N314NNN/StudyCountdown/releases">版本记录</a></p>
+<p align="center"><a href="https://github.com/N314NNN/StudyCountdown/releases/download/v1.0.3/StudyCountdown-1.0.3-arm64.dmg"><strong>下载 macOS 版 v1.0.3 DMG</strong></a>　·　<a href="https://github.com/N314NNN/StudyCountdown/releases">所有版本</a>　·　<a href="CHANGELOG.md">更新日志</a></p>
 
 ## 先学一分钟
 
@@ -25,7 +25,9 @@
 
 ## 看看自己已经做了什么
 
-菜单栏弹窗只看昨天和今天，按分钟汇总。蓝色数字是当前轮次，灰色数字是各科下一轮。打开「学习总面板」，点月历上的任意过往日期，就能看到当天每科的轮次和分钟数。
+菜单栏弹窗只看昨天和今天，按分钟汇总。灰色数字显示今天已完成的轮数，没学过的科目从 **0** 开始。计时中的科目用蓝色显示当前轮次。比如数学第 2 轮完成后，蓝色的 **2** 变成灰色的 **2**。
+
+打开「学习总面板」，点月历上的任意过往日期，就能看到当天每科的轮次和分钟数。
 
 ![学习总面板设计示意，月历与分科时长设置](calendar.png)
 
@@ -33,6 +35,6 @@
 
 ## 安装
 
-需要 **Apple 芯片 Mac** 和 **macOS 14 或更高版本**。打开 DMG，将「学习倒计时」拖入「应用程序」，再从那里启动。关闭总面板后，番茄钟仍留在菜单栏。右键菜单栏倒计时即可退出。
+需要 **Apple 芯片 Mac** 和 **macOS 14 或更高版本**。打开 DMG，将「学习倒计时」拖入「应用程序」，再从那里启动。关闭总面板后，番茄钟仍留在菜单栏。展开菜单栏倒计时，点击右下角「退出软件」即可退出。右键菜单中的退出选项也已保留。
 
-v1.0.1 使用本机临时签名，未使用 Developer ID 签名，也未经 Apple 公证。首次打开时 macOS 可能会阻止运行。请核对下载来源，并参考 [Apple 的安全打开 App 说明](https://support.apple.com/zh-cn/102445)。
+v1.0.3 使用本机临时签名，未使用 Developer ID 签名，也未经 Apple 公证。首次打开时 macOS 可能会阻止运行。请核对下载来源，并参考 [Apple 的安全打开 App 说明](https://support.apple.com/zh-cn/102445)。
